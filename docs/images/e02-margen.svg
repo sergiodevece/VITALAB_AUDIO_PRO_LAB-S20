@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="488" viewBox="0 0 1000 488" role="img" aria-labelledby="tit desc">
+<title id="tit">LAB-S20 · Pico de muestra en seis pruebas</title>
+<desc id="desc">Picos máximos de cuatro frecuencias de muestreo. Con D a 4× todos están por debajo de menos tres dBFS. El nivel con solo el paso alto resonante aumenta y merece una escucha específica.</desc>
+<rect width="1000" height="488" rx="14" fill="#101611"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#edf4ec">
+<text x="28" y="37" text-anchor="start" font-size="16" fill="#91fb62" font-weight="700">LAB-S20    /    E02</text>
+<text x="28" y="75" text-anchor="start" font-size="26" fill="#edf4ec" font-weight="700">Pico de muestra tras la atenuación de 12 dB</text>
+<text x="28" y="103" text-anchor="start" font-size="16" fill="#b6c5bf" font-weight="400">Máximo entre 44,1 · 48 · 88,2 · 96 kHz. Valores en dBFS.</text>
+<path d="M210 155 V421" stroke="#314137" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="210" y="145" text-anchor="middle" font-size="15" fill="#b6c5bf" font-weight="400">−18</text>
+<path d="M348 155 V421" stroke="#314137" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="348" y="145" text-anchor="middle" font-size="15" fill="#b6c5bf" font-weight="400">−12</text>
+<path d="M486 155 V421" stroke="#314137" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="486" y="145" text-anchor="middle" font-size="15" fill="#b6c5bf" font-weight="400">−6</text>
+<path d="M555 155 V421" stroke="#ffbd64" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="555" y="145" text-anchor="middle" font-size="15" fill="#ffbd64" font-weight="400">−3</text>
+<path d="M624 155 V421" stroke="#97a49c" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="624" y="145" text-anchor="middle" font-size="15" fill="#b6c5bf" font-weight="400">0</text>
+<path d="M762 155 V421" stroke="#314137" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="762" y="145" text-anchor="middle" font-size="15" fill="#b6c5bf" font-weight="400">+6</text>
+<text x="860" y="145" text-anchor="end" font-size="16" fill="#b6c5bf" font-weight="700">R · 1×</text>
+<text x="960" y="145" text-anchor="end" font-size="16" fill="#91fb62" font-weight="700">D · 4×</text>
+<text x="28" y="184" text-anchor="start" font-size="16" fill="#edf4ec" font-weight="400">Doble a 1 kHz</text>
+<path d="M705.2371394591 179H484.00622980712" stroke="#799386" stroke-width="3"/><circle cx="705.2371394591" cy="179" r="6.8" stroke="#b6c5bf" fill="#101611" stroke-width="3"/><rect x="477.00622980712" y="172" width="14" height="14" fill="#91fb62" rx="2"/>
+<text x="860" y="184" text-anchor="end" font-size="17" fill="#b6c5bf" font-weight="400">+3,53</text>
+<text x="960" y="184" text-anchor="end" font-size="17" fill="#91fb62" font-weight="700">−6,09</text>
+<text x="28" y="228" text-anchor="start" font-size="16" fill="#edf4ec" font-weight="400">Doble a 9,41 kHz</text>
+<path d="M708.09436735864 223H483.79951413059" stroke="#799386" stroke-width="3"/><circle cx="708.09436735864" cy="223" r="6.8" stroke="#b6c5bf" fill="#101611" stroke-width="3"/><rect x="476.79951413059" y="216" width="14" height="14" fill="#91fb62" rx="2"/>
+<text x="860" y="228" text-anchor="end" font-size="17" fill="#b6c5bf" font-weight="400">+3,66</text>
+<text x="960" y="228" text-anchor="end" font-size="17" fill="#91fb62" font-weight="700">−6,10</text>
+<text x="28" y="272" text-anchor="start" font-size="16" fill="#edf4ec" font-weight="400">Cambios bruscos</text>
+<path d="M687.9441786549501 267H517.2244777644801" stroke="#799386" stroke-width="3"/><circle cx="687.9441786549501" cy="267" r="6.8" stroke="#b6c5bf" fill="#101611" stroke-width="3"/><rect x="510.22447776448007" y="260" width="14" height="14" fill="#91fb62" rx="2"/>
+<text x="860" y="272" text-anchor="end" font-size="17" fill="#b6c5bf" font-weight="400">+2,78</text>
+<text x="960" y="272" text-anchor="end" font-size="17" fill="#91fb62" font-weight="700">−4,64</text>
+<text x="28" y="316" text-anchor="start" font-size="16" fill="#edf4ec" font-weight="400">Barrido</text>
+<path d="M551.36379558409 311H495.32835703863" stroke="#799386" stroke-width="3"/><circle cx="551.36379558409" cy="311" r="6.8" stroke="#b6c5bf" fill="#101611" stroke-width="3"/><rect x="488.32835703863" y="304" width="14" height="14" fill="#91fb62" rx="2"/>
+<text x="860" y="316" text-anchor="end" font-size="17" fill="#b6c5bf" font-weight="400">−3,16</text>
+<text x="960" y="316" text-anchor="end" font-size="17" fill="#91fb62" font-weight="700">−5,59</text>
+<text x="28" y="360" text-anchor="start" font-size="16" fill="#edf4ec" font-weight="400">Solo HP resonante</text>
+<path d="M265.4487075652 355H417.02354071229" stroke="#799386" stroke-width="3"/><circle cx="265.4487075652" cy="355" r="6.8" stroke="#b6c5bf" fill="#101611" stroke-width="3"/><rect x="410.02354071229" y="348" width="14" height="14" fill="#91fb62" rx="2"/>
+<text x="860" y="360" text-anchor="end" font-size="17" fill="#b6c5bf" font-weight="400">−15,59</text>
+<text x="960" y="360" text-anchor="end" font-size="17" fill="#91fb62" font-weight="700">−9,00</text>
+<text x="28" y="404" text-anchor="start" font-size="16" fill="#edf4ec" font-weight="400">Solo LP resonante</text>
+<path d="M661.2906709487299 399H415.27928463228" stroke="#799386" stroke-width="3"/><circle cx="661.2906709487299" cy="399" r="6.8" stroke="#b6c5bf" fill="#101611" stroke-width="3"/><rect x="408.27928463228" y="392" width="14" height="14" fill="#91fb62" rx="2"/>
+<text x="860" y="404" text-anchor="end" font-size="17" fill="#b6c5bf" font-weight="400">+1,62</text>
+<text x="960" y="404" text-anchor="end" font-size="17" fill="#91fb62" font-weight="700">−9,07</text>
+<circle cx="36" cy="454" r="6" stroke="#b6c5bf" fill="#101611" stroke-width="3"/><rect x="232" y="448" width="12" height="12" rx="2" fill="#91fb62"/><path d="M427 443V466" stroke="#ffbd64" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="52" y="460" text-anchor="start" font-size="16" fill="#b6c5bf" font-weight="400">Referencia R</text>
+<text x="257" y="460" text-anchor="start" font-size="16" fill="#91fb62" font-weight="400">Candidata D</text>
+<text x="442" y="460" text-anchor="start" font-size="16" fill="#ffbd64" font-weight="400">Máximo previsto de −3 dBFS</text>
+</g></svg>

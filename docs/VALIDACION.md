@@ -1,15 +1,15 @@
 # Qué debe demostrar el LAB-S20
 
-[LAB-S20](../README.md) · [Ensayo E01](ENSAYO-E01.md) · 15 de diciembre de 2026
+[LAB-S20](../README.md) · [Ensayo E01](ENSAYO-E01.md) · [Ensayo E02](ENSAYO-E02.md) · 15 de diciembre de 2026
 
-El proyecto está en diseño técnico. Hay comprobaciones numéricas de componentes aislados. Siguen pendientes la revisión independiente de arquitectura, la integración del instrumento y la escucha.
+El proyecto está en diseño técnico. La ruta de filtros D a 4× es la candidata para el prototipo. Se han verificado el margen y la distorsión en las condiciones de E02. Siguen pendientes la revisión independiente de arquitectura, la integración del instrumento y la escucha.
 
 ## Prioridades del prototipo
 
 | Orden | Comportamiento que debe demostrarse | Criterio y evidencia |
 | --- | --- | --- |
-| 1 · Nivel y filtros | Controlar la acumulación de energía con ambos filtros resonando | Repetir F01–F05, incluyendo el caso fallido. Fijar antes de medir el margen de salida y el límite de distorsión. Conservar respuesta, picos y coste por bloque de cada candidato. |
-| 2 · Voz sin cables | Tocar, ligar, volver a la tecla anterior y soltar sin dejar notas colgadas | Probar osciladores, ruido, anillo, portamento, envolventes y VCA. Con cola y ruido desactivados, recuperar silencio al terminar la relajación. Verificar cortes cruzados y automatización. |
+| 1 · Nivel y filtros | Controlar la acumulación de energía con ambos filtros resonando | E02 reproduce la sobrecarga de E01 y evalúa alternativas. Repetir con osciladores y modulación reales, conservar el margen mínimo propuesto de 3 dB y medir el coste por bloque en macOS. |
+| 2 · Voz sin cables | Tocar, ligar, volver a la tecla anterior y soltar sin dejar notas colgadas | Probar osciladores, ruido, anillo, portamento, envolventes y VCA. Con cola y ruido desactivados, recuperar silencio al terminar la relajación. Verificar cortes cruzados, automatización, alineación de los controles y declaración del retardo de 128 muestras. |
 | 3 · Panel | Cambiar conexiones durante una nota sin bloquear el audio | Conservar el contrato P01–P02. Medir saltos, probar las rutas restauradas, conexiones rechazadas y reinicio sin bucles. Revisar lectura, arrastre y desmontaje a escala real. |
 | 4 · Arpegiador | Mantener y reemplazar un grupo, cambiar reloj y parar | Extender H01 a cinco modos y cuatro octavas. Verificar offsets por muestra, Gate, Swing, tempos fraccionarios, reinicio de transporte, teclado físico y virtual, y estado al desactivar HOLD. |
 | 5 · Eco | Abrir solo las repeticiones y recuperar el centro al reducir anchura | Extender D01 a tiempos fraccionarios y móviles. Comparar señal seca, suma mono, decaimiento y realimentación extrema. La parada normal conserva la cola. La de emergencia debe apagarla. |
@@ -22,7 +22,7 @@ El primer recorrido integrado une una voz, el mezclador, los dos filtros y el VC
 
 | Etapa | Estado | Evidencia necesaria para avanzar |
 | --- | --- | --- |
-| 01 · Arquitectura | En revisión | Resolver nivel, tamaño del panel y envolventes. Fijar parámetros, presupuesto de CPU, dependencias y plataformas con versiones. |
+| 01 · Arquitectura | En revisión | Revisar el nivel con la voz integrada, el tamaño del panel y las envolventes. Fijar parámetros, presupuesto de CPU, dependencias y plataformas con versiones. |
 | 02 · Prototipo | Pendiente | Recorrido integrado que se pueda tocar. Registrar qué funciones responden y cuáles continúan simuladas. |
 | 03 · Verificación | Parcial en componentes | Repetición sobre el artefacto exacto, pruebas de tiempo real, memoria y fugas, reapertura de sesión, validadores y carga por formato. |
 | 04 · Auditoría | Pendiente | Una revisión técnica separada de la implementación, con reproducción de hallazgos y resolución de los bloqueantes. |
