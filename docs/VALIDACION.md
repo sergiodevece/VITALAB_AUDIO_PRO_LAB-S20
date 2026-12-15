@@ -1,8 +1,8 @@
 # Qué debe demostrar el LAB-S20
 
-[LAB-S20](../README.md) · [Ensayo E01](ENSAYO-E01.md) · [Ensayo E02](ENSAYO-E02.md) · 15 de diciembre de 2026
+[LAB-S20](../README.md) · [Ensayo E01](ENSAYO-E01.md) · [Ensayo E02](ENSAYO-E02.md) · [Ensayo E03](ENSAYO-E03.md) · 15 de diciembre de 2026
 
-El proyecto está en diseño técnico. La ruta de filtros D a 4× es la candidata para el prototipo. Se han verificado el margen y la distorsión en las condiciones de E02. Siguen pendientes la revisión independiente de arquitectura, la integración del instrumento y la escucha.
+El proyecto está en diseño técnico. El primer prototipo privado E03 integra la ruta de filtros D a 4×. Se han verificado el margen y la distorsión en las condiciones de E02. Siguen pendientes la revisión independiente de arquitectura, la integración del instrumento y la escucha.
 
 ## Prioridades del prototipo
 
@@ -16,14 +16,14 @@ El proyecto está en diseño técnico. La ruta de filtros D a 4× es la candidat
 | 6 · Entrada externa | Usar una señal externa como audio o como control del instrumento | Probar ausencia de bus, silencio, seguimiento de amplitud, umbrales de disparo y pérdida de entrada. Comprobar que ninguna ruta externa se activa sola. |
 | 7 · Sesión | Guardar, cerrar, reabrir y reconocer el mismo instrumento | Comparar identificadores, valores y cables. Arrancar sin teclas retenidas. Rechazar estados incompletos sin pérdida del ajuste en uso. Repetir con bloques variables y cambios de frecuencia. |
 
-El primer recorrido integrado une una voz, el mezclador, los dos filtros y el VCA con el eco seco. El usuario debe poder comprobarlo sin cablear el panel. El siguiente recorrido utiliza la [prueba de muestreo por flancos](PANEL.md) para variar el corte con el arpegiador.
+El primer recorrido de E03 une dos osciladores, el mezclador, dos filtros y el VCA sin cables ni eco. Ha pasado por el banco numérico. Quedan la prueba de interpretación y la escucha. El siguiente recorrido utiliza la [prueba de muestreo por flancos](PANEL.md) para variar el corte con el arpegiador.
 
 ## Puntos de revisión
 
 | Etapa | Estado | Evidencia necesaria para avanzar |
 | --- | --- | --- |
 | 01 · Arquitectura | En revisión | Revisar el nivel con la voz integrada, el tamaño del panel y las envolventes. Fijar parámetros, presupuesto de CPU, dependencias y plataformas con versiones. |
-| 02 · Prototipo | Pendiente | Recorrido integrado que se pueda tocar. Registrar qué funciones responden y cuáles continúan simuladas. |
+| 02 · Prototipo | Pendiente de escucha | Verificar E03 en un navegador de escritorio, comparar ambos caminos, medir la latencia de interpretación y registrar las conclusiones. |
 | 03 · Verificación | Parcial en componentes | Repetición sobre el artefacto exacto, pruebas de tiempo real, memoria y fugas, reapertura de sesión, validadores y carga por formato. |
 | 04 · Auditoría | Pendiente | Una revisión técnica separada de la implementación, con reproducción de hallazgos y resolución de los bloqueantes. |
 | 05 · Aceptación musical | Pendiente | Prueba humana a nivel igualado y anotación de comportamiento, ergonomía, carácter y limitaciones. |
