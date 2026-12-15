@@ -50,7 +50,7 @@ La entrada externa tiene un recorrido aparte. Un bus opcional alimentaría un se
 
 **Envolventes.** La imagen presenta dos ADSR idénticas. Para comparar con el instrumento de referencia proponemos ensayar EG1 con retardo, ataque y relajación, y EG2 con mantenimiento temporal, ataque, caída, sostenido y relajación. El tiempo de mantenimiento de EG2 es independiente del botón HOLD del arpegiador. La decisión afecta a la rotulación y al número de mandos.
 
-**Eco de cinta.** Dos lecturas de una misma memoria circular, con mezcla directa común. Partir de tiempos fijos y añadir después tiempo libre o sincronizado, interpolación al mover TIME, pérdida de agudos por vuelta, saturación, fluctuación lenta y rápida, y realimentación acotada. Escuchar cada incorporación a nivel igualado. El ensayo D01 solo cubre la separación de las lecturas.
+**Eco de cinta.** Dos lecturas de una misma memoria circular, con mezcla directa común. Partir de tiempos fijos y añadir después tiempo libre o sincronizado, interpolación al mover TIME, pérdida de agudos por vuelta, saturación, fluctuación lenta y rápida, y realimentación acotada. Escuchar cada incorporación a nivel igualado. El ensayo D01 solo cubre la separación de las lecturas. El [prototipo E04](ENSAYO-E04.md) usa un búfer por canal para permitir que cada cabezal realimente al otro con una señal distinta. El banco de escucha arranca con el efecto activo para oírlo desde la primera pulsación. La propuesta de arranque en seco para una sesión nueva se mantiene en revisión.
 
 ## 4. Interpretación y reloj
 
