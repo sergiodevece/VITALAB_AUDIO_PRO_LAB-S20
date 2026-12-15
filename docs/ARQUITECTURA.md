@@ -63,9 +63,11 @@ La entrada externa tiene un recorrido aparte. Un bus opcional alimentaría un se
 | Detener transporte | Cancelar eventos pendientes y vaciar teclas y grupo memorizado. Conservar el ajuste de HOLD y permitir la cola del eco. |
 | Parada de emergencia | Liberar voz y eventos, vaciar el eco sin bloqueo y volver a un estado conocido. |
 
-El arpegiador recorrería de una a cuatro octavas en sentido ascendente, descendente, de ida y vuelta, por orden de pulsación o en orden aleatorio. El parámetro Gate determina la duración. Swing desplaza el segundo paso de cada pareja y conserva la duración total de la pareja. El reloj puede ser interno, seguir al anfitrión o recibir flancos de la entrada de avance del panel. Una fuente conectada al panel tiene prioridad sobre el reloj seleccionado.
+El [prototipo E05](ENSAYO-E05.md) recorre las teclas del intérprete en cinco órdenes y de una a cuatro octavas. GATE determina la duración de cada pulsación. SWING retrasa el segundo paso de cada pareja y conserva la duración total a tempo constante. El reloj interno puede tomar una copia del tempo de la cinta. Los mandos del arpegiador dejan intactos los parámetros de los dos cabezales.
 
-Los eventos se ubican por muestra. Si dos eventos coinciden, procesar primero la parada de emergencia, después las liberaciones y finalmente las pulsaciones. Una parada suprime el arranque en esa misma muestra. Quedan por verificar los cambios de transporte, las pulsaciones repetidas de una misma nota, el orden de eventos con pedal y la precisión del reloj a tempos fraccionarios.
+El procesador sitúa los pasos y cierres de puerta dentro de cada bloque con precisión de una muestra. Las acciones externas se aplican cuando el motor recibe los mensajes. E05 comprueba la sustitución de grupos, las fuentes duplicadas y el tempo fraccionario. Quedan por validar el pedal y la prioridad de las órdenes simultáneas de transporte.
+
+La integración futura prevé seguir al anfitrión o recibir flancos de la entrada de avance del panel. Una fuente conectada al panel tendría prioridad sobre el reloj seleccionado. La parada de emergencia deberá prevalecer sobre cualquier disparo que coincida en la misma muestra.
 
 ## 5. Integración y memoria de sesión
 
