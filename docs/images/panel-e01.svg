@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="404" viewBox="0 0 344 404" role="img" aria-labelledby="tit desc">
+<title id="tit">LAB-S20 · Propuesta de 28 conectores</title>
+<desc id="desc">Diecisiete salidas con aros circulares a la izquierda y once entradas con marcos cuadrados a la derecha.</desc>
+<rect x="0.5" y="0.5" width="343" height="403" rx="8" fill="#101411" stroke="#698363"/>
+<path d="M202 5V397 M8 32H336" stroke="#648c54"/>
+<path d="M7 96H196 M208 96H337" stroke="#2a372b"/>
+<path d="M7 156H196 M208 156H337" stroke="#2a372b"/>
+<path d="M7 216H196 M208 216H337" stroke="#2a372b"/>
+<path d="M7 276H196 M208 276H337" stroke="#2a372b"/>
+<path d="M7 336H196 M208 336H337" stroke="#2a372b"/>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="bold" text-anchor="middle" fill="#87fa53">
+<text x="100" y="22" font-size="14" letter-spacing="1.5">OUT  ·  17</text>
+<text x="272" y="22" font-size="14" letter-spacing="1.5">IN  ·  11</text>
+<g id="vco1" transform="translate(36 76)"><title>vco1</title>
+<text y="-22" font-size="10.6">VCO 1</text>
+<circle r="12" fill="#243323" stroke="#83e75d" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="vco2" transform="translate(101 76)"><title>vco2</title>
+<text y="-22" font-size="10.6">VCO 2</text>
+<circle r="12" fill="#243323" stroke="#83e75d" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="ext-audio" transform="translate(166 76)"><title>ext.audio</title>
+<text y="-22" font-size="10.6">EXT AUDIO</text>
+<circle r="12" fill="#243323" stroke="#83e75d" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="hp-audio" transform="translate(240 76)"><title>hp.audio</title>
+<text y="-22" font-size="10.6">HP AUDIO</text>
+<rect x="-12" y="-12" width="24" height="24" rx="3" fill="#203720" stroke="#93f864" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="lp-audio" transform="translate(306 76)"><title>lp.audio</title>
+<text y="-22" font-size="10.6">LP AUDIO</text>
+<rect x="-12" y="-12" width="24" height="24" rx="3" fill="#203720" stroke="#93f864" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="white" transform="translate(36 136)"><title>white</title>
+<text y="-22" font-size="10.6">WHITE</text>
+<circle r="12" fill="#243323" stroke="#83e75d" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="pink" transform="translate(101 136)"><title>pink</title>
+<text y="-22" font-size="10.6">PINK</text>
+<circle r="12" fill="#243323" stroke="#83e75d" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="sh" transform="translate(166 136)"><title>sh</title>
+<text y="-22" font-size="10.6">S&amp;H</text>
+<circle r="12" fill="#243323" stroke="#83e75d" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="sh-in" transform="translate(240 136)"><title>sh.in</title>
+<text y="-22" font-size="10.6">S&amp;H IN</text>
+<rect x="-12" y="-12" width="24" height="24" rx="3" fill="#203720" stroke="#93f864" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="sh-clk" transform="translate(306 136)"><title>sh.clk</title>
+<text y="-22" font-size="10.6">S&amp;H CLK</text>
+<rect x="-12" y="-12" width="24" height="24" rx="3" fill="#203720" stroke="#93f864" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="lfo" transform="translate(36 196)"><title>lfo</title>
+<text y="-22" font-size="10.6">LFO</text>
+<circle r="12" fill="#243323" stroke="#83e75d" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="lfo-inv" transform="translate(101 196)"><title>lfo.inv</title>
+<text y="-22" font-size="10.6">LFO INV</text>
+<circle r="12" fill="#243323" stroke="#83e75d" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="lfo-pulse" transform="translate(166 196)"><title>lfo.pulse</title>
+<text y="-22" font-size="10.6">LFO PLS</text>
+<circle r="12" fill="#243323" stroke="#83e75d" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="hp-cv" transform="translate(240 196)"><title>hp.cv</title>
+<text y="-22" font-size="10.6">HP CV</text>
+<rect x="-12" y="-12" width="24" height="24" rx="3" fill="#203720" stroke="#93f864" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="lp-cv" transform="translate(306 196)"><title>lp.cv</title>
+<text y="-22" font-size="10.6">LP CV</text>
+<rect x="-12" y="-12" width="24" height="24" rx="3" fill="#203720" stroke="#93f864" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="eg1" transform="translate(36 256)"><title>eg1</title>
+<text y="-22" font-size="10.6">EG 1</text>
+<circle r="12" fill="#243323" stroke="#83e75d" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="eg2" transform="translate(101 256)"><title>eg2</title>
+<text y="-22" font-size="10.6">EG 2</text>
+<circle r="12" fill="#243323" stroke="#83e75d" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="ext-env" transform="translate(166 256)"><title>ext.env</title>
+<text y="-22" font-size="10.6">EXT ENV</text>
+<circle r="12" fill="#243323" stroke="#83e75d" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="vca-cv" transform="translate(240 256)"><title>vca.cv</title>
+<text y="-22" font-size="10.6">VCA CV</text>
+<rect x="-12" y="-12" width="24" height="24" rx="3" fill="#203720" stroke="#93f864" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="pitch-cv" transform="translate(306 256)"><title>pitch.cv</title>
+<text y="-22" font-size="10.6">PITCH CV</text>
+<rect x="-12" y="-12" width="24" height="24" rx="3" fill="#203720" stroke="#93f864" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="eg1-inv" transform="translate(36 316)"><title>eg1.inv</title>
+<text y="-22" font-size="10.6">EG1 INV</text>
+<circle r="12" fill="#243323" stroke="#83e75d" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="eg2-inv" transform="translate(101 316)"><title>eg2.inv</title>
+<text y="-22" font-size="10.6">EG2 INV</text>
+<circle r="12" fill="#243323" stroke="#83e75d" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="ext-gate" transform="translate(166 316)"><title>ext.gate</title>
+<text y="-22" font-size="10.6">EXT GATE</text>
+<circle r="12" fill="#243323" stroke="#83e75d" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="eg1-trig" transform="translate(240 316)"><title>eg1.trig</title>
+<text y="-22" font-size="10.6">EG1 TRIG</text>
+<rect x="-12" y="-12" width="24" height="24" rx="3" fill="#203720" stroke="#93f864" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="eg2-trig" transform="translate(306 316)"><title>eg2.trig</title>
+<text y="-22" font-size="10.6">EG2 TRIG</text>
+<rect x="-12" y="-12" width="24" height="24" rx="3" fill="#203720" stroke="#93f864" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="key-gate" transform="translate(68 376)"><title>key.gate</title>
+<text y="-22" font-size="10.6">KEY GATE</text>
+<circle r="12" fill="#243323" stroke="#83e75d" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="arp-gate" transform="translate(134 376)"><title>arp.gate</title>
+<text y="-22" font-size="10.6">ARP GATE</text>
+<circle r="12" fill="#243323" stroke="#83e75d" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+<g id="arp-step" transform="translate(273 376)"><title>arp.step</title>
+<text y="-22" font-size="10.6">ARP STEP</text>
+<rect x="-12" y="-12" width="24" height="24" rx="3" fill="#203720" stroke="#93f864" stroke-width="1.4"/>
+<circle r="7" stroke="#b9cbb6" stroke-width="1.7" fill="#060806"/></g>
+</g></svg>
