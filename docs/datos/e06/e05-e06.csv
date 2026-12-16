@@ -1,0 +1,17 @@
+fs,scenario,blocks,frames,diff_L,diff_R
+44100,dry,128,62622,0,0
+44100,tape,variable,62622,0,0
+44100,arp,128,62622,0,0
+44100,viaje,variable,62622,0,0
+48000,dry,128,68160,0,0
+48000,tape,variable,68160,0,0
+48000,arp,128,68160,0,0
+48000,viaje,variable,68160,0,0
+88200,dry,128,125244,0,0
+88200,tape,variable,125244,0,0
+88200,arp,128,125244,0,0
+88200,viaje,variable,125244,0,0
+96000,dry,128,136320,0,0
+96000,tape,variable,136320,0,0
+96000,arp,128,136320,0,0
+96000,viaje,variable,136320,0,0

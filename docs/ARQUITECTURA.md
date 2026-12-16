@@ -30,7 +30,7 @@ flowchart TD
 
 La línea discontinua representa modulación con profundidad ajustable. En el recorrido inicial la profundidad es cero. Una única voz puede recibir un grupo de teclas del arpegiador. El motor calcula una sola altura en cada instante. Las repeticiones de notas anteriores pueden seguir presentes en el eco.
 
-La entrada externa tiene un recorrido aparte. Un bus opcional alimentaría un seguidor de envolvente, un detector de disparo y una salida de audio para el panel. El usuario decide si emplea el audio, sus señales de control o ambos. Sin bus disponible, el generador interno tiene que seguir funcionando.
+La entrada externa tiene un recorrido aparte. En E06, la entrada opcional del navegador alimenta un seguidor de envolvente, un detector de disparo y una salida de audio para el panel. El usuario decide si emplea el audio, sus señales de control o ambos. Sin bus disponible, el generador interno tiene que seguir funcionando.
 
 ## 2. Decisiones y alternativas
 
@@ -67,14 +67,14 @@ El [prototipo E05](ENSAYO-E05.md) recorre las teclas del intérprete en cinco ó
 
 El procesador sitúa los pasos y cierres de puerta dentro de cada bloque con precisión de una muestra. Las acciones externas se aplican cuando el motor recibe los mensajes. E05 comprueba la sustitución de grupos, las fuentes duplicadas y el tempo fraccionario. Quedan por validar el pedal y la prioridad de las órdenes simultáneas de transporte.
 
-La integración futura prevé seguir al anfitrión o recibir flancos de la entrada de avance del panel. Una fuente conectada al panel tendría prioridad sobre el reloj seleccionado. La parada de emergencia deberá prevalecer sobre cualquier disparo que coincida en la misma muestra.
+En [E06](ENSAYO-E06.md), un cable en ARP STEP sustituye el reloj interno. La sincronización con el transporte de un anfitrión se reserva para la integración futura. La parada de emergencia deberá prevalecer sobre cualquier disparo que coincida en la misma muestra.
 
 ## 5. Integración y memoria de sesión
 
 - **Control.** El editor envía cambios por identificador estable. Cada cable conserva origen, destino y, cuando proceda, profundidad. El color es una preferencia visual.
 - **Motor.** Preparar memoria, líneas de retardo y tablas fuera del hilo de audio. Validar cada modificación de rutas antes del intercambio. Publicar una configuración completa al borde de bloque y devolver la anterior al hilo de control para su retirada. Evitar asignaciones, esperas, destrucciones, acceso a archivos y registro de texto en el procesamiento.
 - **Anfitrión.** Consumir los eventos en su posición dentro del bloque y admitir bloques variables, vacíos y mayores que el valor orientativo. Si el bloque supera el espacio reservado, dividirlo conservando estado y posiciones.
-- **Recuperación.** Versionar los parámetros y las rutas. No restaurar teclas pulsadas, disparos, memoria de HOLD ni el contenido del eco. Ante datos incoherentes, rechazar la carga completa y preservar el último estado válido. Una sesión nueva arranca sin cables y con el eco seco.
+- **Recuperación.** Versionar los parámetros y las rutas. No restaurar teclas pulsadas, disparos, memoria de HOLD ni el contenido del eco. Ante datos incoherentes, rechazar la carga completa y preservar el último estado válido. El prototipo E06 arranca sin cables y con la cinta de E05 activa. El estado inicial en el anfitrión sigue pendiente de decisión.
 
 Se propone comenzar la integración en macOS sobre Apple Silicon. Evaluar AU, VST3 y aplicación autónoma por separado. El banco actual funciona fuera del anfitrión.
 
