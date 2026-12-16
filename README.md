@@ -10,7 +10,7 @@ La idea es poder tocar desde la primera tecla, con todos los cables guardados. A
 
 El diseño toma como referencia el flujo de trabajo del Korg MS-20. Propone dos osciladores, ruido y dos filtros resonantes en serie, primero paso alto y después paso bajo. El arpegiador con **HOLD** deja las manos libres para trabajar con el panel. El eco de cinta reparte las repeticiones en estéreo y conserva la señal directa en el centro.
 
-> **Prototipo privado E06 · 16 de diciembre de 2026.** El panel semimodular conecta 17 salidas con 11 entradas. Se pueden guardar el sonido y los cables en un archivo local. El instrumento arranca sin cables y mantiene el sonido de E05. Quedan pendientes la escucha de E06 y la integración en el DAW.
+> **Prototipo privado E07 · 16 de diciembre de 2026.** El banco de grabación permite capturar, escuchar y guardar en WAV la salida estéreo del instrumento. E06 continúa como referencia LIVE. La integración con el grabador de VITADAW y la aplicación nativa independiente siguen en diseño.
 
 ## Ingeniería
 
@@ -24,6 +24,7 @@ El diseño toma como referencia el flujo de trabajo del Korg MS-20. Propone dos 
 | [E04 · Eco de cinta estéreo](docs/ENSAYO-E04.md) | Tiempos de llegada, retorno cruzado, comparación de la voz seca y margen con realimentación alta. |
 | [E05 · Arpegiador con HOLD](docs/ENSAYO-E05.md) | Memoria de teclas, orden de recorrido, precisión del reloj y comparación estéreo con E04. |
 | [E06 · Panel semimodular](docs/ENSAYO-E06.md) | Comparación con E05 sin cables, pruebas de las 87 rutas válidas y cambios de cableado durante una pulsación. |
+| [E07 · Grabación estéreo](docs/ENSAYO-E07.md) | Captura a 24 y 32 bits, continuidad de tomas y comparación con E06 durante la grabación. |
 | [Plan de validación](docs/VALIDACION.md) | Qué falta para validar la voz, conservar una sesión y evaluar cada formato. |
 
 ## Del primer ensayo al prototipo
